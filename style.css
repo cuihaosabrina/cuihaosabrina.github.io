@@ -99,3 +99,15 @@ aside .email-line{display:flex;align-items:center;gap:8px;margin-top:14px;font-s
 aside .email-line:hover span{text-decoration:underline}
 aside .email-line .profile-icon{flex:none}
 html[data-theme="dark"] aside .email-line{color:#a8d8d6}
+#about .borders{margin:26px 0 22px}
+#about .borders-title{margin:0 0 8px;font:italic 17px/1.4 Georgia,"Times New Roman",serif;color:#245c65}
+#about .borders-row{margin:0;display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+#about .flag{display:inline-flex;width:30px;height:20px;border-radius:3px;overflow:hidden;box-shadow:0 0 0 1px rgba(23,63,72,.18);flex:none}
+#about .flag svg{width:100%;height:100%;display:block}
+#about .flag-next{align-items:center;justify-content:center;box-shadow:none;border:1.5px dashed #a56c36;color:#a56c36;font:600 13px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;box-sizing:border-box}
+#about .borders-arrow{color:#8a9a9c;font-size:15px}
+html[lang=zh-CN] #about .borders-title{font-style:normal;font-family:"Noto Serif SC","Songti SC",serif}
+html[data-theme="dark"] #about .borders-title{color:#a8d8d6}
+html[data-theme="dark"] #about .flag{box-shadow:0 0 0 1px rgba(255,255,255,.18)}
+html[data-theme="dark"] #about .flag-next{border-color:#d8b47d;color:#d8b47d;box-shadow:none}
+html[data-theme="dark"] #about .borders-arrow{color:#7f9396}
