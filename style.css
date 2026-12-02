@@ -171,3 +171,4 @@ aside .contact-block .flag-next{font-size:15px;width:auto;padding:0}
 @media(min-width:781px){html.sb-round aside .contact-block,html.sb-card aside .contact-block{margin:0 auto}}
 aside .borders-next{display:inline-flex;align-items:center;gap:2px}
 aside .borders-wink{font-size:14px;line-height:1}
+button{font-family:inherit}
