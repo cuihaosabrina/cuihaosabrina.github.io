@@ -122,3 +122,4 @@ main h2,#about h2,section h2{font-size:26px}
 #about > p,main section > p{font-size:15px;line-height:1.75}
 html[lang=zh-CN] aside h1{font-size:34px}
 @media(max-width:780px){aside h1{font-size:32px}}
+@media(min-width:781px){aside .portrait{width:200px;height:200px}}
