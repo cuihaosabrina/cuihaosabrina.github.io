@@ -102,12 +102,12 @@ html[data-theme="dark"] aside .email-line{color:#a8d8d6}
 aside .borders{margin:16px 0 0;grid-column:1/-1}
 aside .borders-title{margin:0 0 7px;font:italic 15px/1.4 Georgia,"Times New Roman",serif;color:#245c65}
 aside .borders-row{margin:0;display:flex;align-items:center;flex-wrap:nowrap;gap:5px}
-aside .flag{display:inline-flex;width:24px;height:16px;border-radius:2.5px;overflow:hidden;box-shadow:0 0 0 1px rgba(23,63,72,.18);flex:none}
+aside .flag{display:inline-flex;width:24px;height:16px;border-radius:2.5px;overflow:hidden;box-shadow:0 0 0 1px rgba(23,63,72,.22);flex:none}
 aside .flag svg{width:100%;height:100%;display:block}
-aside .flag-next{align-items:center;justify-content:center;box-shadow:none;border:1.5px dashed #a56c36;color:#a56c36;font:600 11px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;box-sizing:border-box}
+aside .flag-next{width:auto;align-items:center;justify-content:center;box-shadow:none;border:0;border-radius:0;overflow:visible;color:#a56c36;font:700 17px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:0 2px}
 aside .borders-arrow{color:#8a9a9c;font-size:13px}
 html[lang=zh-CN] aside .borders-title{font-style:normal;font-family:"Noto Serif SC","Songti SC",serif}
 html[data-theme="dark"] aside .borders-title{color:#a8d8d6}
 html[data-theme="dark"] aside .flag{box-shadow:0 0 0 1px rgba(255,255,255,.18)}
-html[data-theme="dark"] aside .flag-next{border-color:#d8b47d;color:#d8b47d;box-shadow:none}
+html[data-theme="dark"] aside .flag-next{color:#d8b47d;box-shadow:none}
 html[data-theme="dark"] aside .borders-arrow{color:#7f9396}
