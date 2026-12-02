@@ -123,3 +123,15 @@ main h2,#about h2,section h2{font-size:26px}
 html[lang=zh-CN] aside h1{font-size:34px}
 @media(max-width:780px){aside h1{font-size:32px}}
 @media(min-width:781px){aside .portrait{width:200px;height:200px}}
+/* Sidebar variants (preview only until chosen) */
+@media(min-width:781px){
+html.sb-round aside,html.sb-card aside{text-align:center}
+html.sb-round aside .portrait,html.sb-card aside .portrait{width:150px;height:150px;border-radius:50%;margin:0 auto 4px;box-shadow:0 0 0 4px #fff,0 0 0 5px #dce4e3;border:0;outline:0;object-position:45% 30%}
+html.sb-round aside .borders-row,html.sb-card aside .borders-row{justify-content:center}
+html.sb-round aside .profile-links,html.sb-card aside .profile-links{grid-template-columns:auto auto;justify-content:center;column-gap:22px;text-align:left}
+html.sb-round aside .email-line,html.sb-card aside .email-line{margin-left:auto;margin-right:auto}
+html.sb-card aside{background:#fff;border:1px solid #e3e9e8;border-radius:14px;box-shadow:0 6px 22px rgba(23,63,72,.07);padding:28px 22px 24px}
+html[data-theme="dark"].sb-card aside{background:#172126;border-color:#2c3c40;box-shadow:none}
+html[data-theme="dark"].sb-round aside .portrait,html[data-theme="dark"].sb-card aside .portrait{box-shadow:0 0 0 4px #111619,0 0 0 5px #35494d}
+}
+@media(min-width:781px){html.sb-card aside{padding:28px 16px 24px}html.sb-card aside .profile-links{column-gap:14px}html.sb-card aside .profile-links a,html.sb-round aside .profile-links a{white-space:nowrap}}
