@@ -241,3 +241,5 @@ html.rm-simple #research-map .rm-toggle{border:0;padding:0;background:none;gap:1
 html.rm-simple #research-map .rm-tab{padding:2px 0;border-radius:0;font-size:14px;border-bottom:2px solid transparent}
 html.rm-simple #research-map .rm-tab[aria-pressed="true"]{background:none;color:var(--rm-accent);border-bottom-color:var(--rm-accent)}
 html.rm-simple #research-map .rm-tab[aria-pressed="true"]:hover{color:var(--rm-accent)}
+/* Mobile: sidebar one notch smaller than body, same rule as desktop */
+@media(max-width:780px){aside,aside p,aside .role,aside .degree,.profile-links a,aside .email-line,html[lang=zh-CN] aside .degree,html[lang=zh-CN] .profile-links a,html[lang=zh-CN] aside p{font-size:15px}}
