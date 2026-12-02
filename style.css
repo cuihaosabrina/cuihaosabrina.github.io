@@ -211,3 +211,15 @@ aside,aside p,aside .role,aside .degree,.profile-links a,aside .email-line,html[
 }
 @media(max-width:780px){aside{grid-template-columns:112px 1fr;column-gap:18px}}
 @media(max-width:375px){aside{grid-template-columns:100px 1fr;column-gap:14px}aside .portrait,html.sb-round aside .portrait{width:100px;height:100px}}
+/* Same divider for every section: title, copper accent, thin line */
+.section-heading{position:relative;border-bottom:1px solid #dfe7e8;padding-bottom:15px;margin-bottom:17px;align-items:baseline}
+.section-heading h2{position:static;margin:0;padding:0;border:0}
+.section-heading h2::after,.section-heading h2:after{display:none!important}
+.section-heading::after{content:"";position:absolute;left:0;bottom:-1px;width:45px;height:2px;background:#a56c36}
+.section-heading>a{margin:0}
+.section-heading + .publication{border-top:0}
+html[data-theme="dark"] .section-heading{border-bottom-color:#35494d}
+html[data-theme="dark"] .section-heading::after{background:#d8b47d}
+@media(max-width:780px){.section-heading{flex-direction:row;align-items:baseline;justify-content:space-between;flex-wrap:wrap;row-gap:4px}.section-heading>a{margin:0;align-self:auto}}
+/* Sidebar one notch smaller than body so both read the same size */
+@media(min-width:781px){aside,aside p,aside .role,aside .degree,.profile-links,.profile-links a,aside .email-line{font-size:14.5px}html[lang=zh-CN] aside,html[lang=zh-CN] aside p,html[lang=zh-CN] aside .role,html[lang=zh-CN] aside .degree,html[lang=zh-CN] .profile-links a,html[lang=zh-CN] aside .email-line{font-size:15px}}
