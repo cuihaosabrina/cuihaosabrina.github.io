@@ -111,3 +111,4 @@ html[data-theme="dark"] aside .borders-title{color:#a8d8d6}
 html[data-theme="dark"] aside .flag{box-shadow:0 0 0 1px rgba(255,255,255,.18)}
 html[data-theme="dark"] aside .flag-next{color:#d8b47d;box-shadow:none}
 html[data-theme="dark"] aside .borders-arrow{color:#7f9396}
+aside .borders-title .wink{font-style:normal;display:inline-block;transform:none}
