@@ -201,3 +201,13 @@ aside,aside p,aside .role,aside .degree,.profile-links,.profile-links a,aside .e
 html[lang=zh-CN] body,html[lang=zh-CN] #about > p,html[lang=zh-CN] main section > p{font-size:16px;line-height:1.7}
 @media(min-width:781px){html[lang=zh-CN] aside,html[lang=zh-CN] aside p,html[lang=zh-CN] aside .role,html[lang=zh-CN] aside .degree,html[lang=zh-CN] .profile-links a,html[lang=zh-CN] aside .email-line{font-size:16px}}
 @media(max-width:780px){html[lang=zh-CN] aside h1{font-size:26px}html[lang=zh-CN] aside .degree,html[lang=zh-CN] .profile-links a{font-size:15px}}
+/* Body a touch larger on desktop; mobile sidebar matches body */
+@media(min-width:781px){
+body,#about > p,main section > p{font-size:15.5px}
+aside,aside p,aside .role,aside .degree,.profile-links,.profile-links a,aside .email-line{font-size:15.5px}
+}
+@media(max-width:780px){
+aside,aside p,aside .role,aside .degree,.profile-links a,aside .email-line,html[lang=zh-CN] aside .degree,html[lang=zh-CN] .profile-links a{font-size:16px}
+}
+@media(max-width:780px){aside{grid-template-columns:112px 1fr;column-gap:18px}}
+@media(max-width:375px){aside{grid-template-columns:100px 1fr;column-gap:14px}aside .portrait,html.sb-round aside .portrait{width:100px;height:100px}}
