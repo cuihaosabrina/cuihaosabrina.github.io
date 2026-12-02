@@ -172,3 +172,8 @@ aside .contact-block .flag-next{font-size:15px;width:auto;padding:0}
 aside .borders-next{display:inline-flex;align-items:center;gap:2px}
 aside .borders-wink{font-size:14px;line-height:1}
 button{font-family:inherit}
+aside{} .publication .venue-year{display:none}
+html.pub-noyear .publication{grid-template-columns:minmax(0,1fr)}
+html.pub-noyear .publication .year{display:none}
+html.pub-noyear .publication .venue-year{display:inline}
+html.h-bold main h2,html.h-bold section h2{font-weight:700}
