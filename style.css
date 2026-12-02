@@ -245,3 +245,7 @@ html.rm-simple #research-map .rm-tab[aria-pressed="true"]:hover{color:var(--rm-a
 @media(max-width:780px){aside,aside p,aside .role,aside .degree,.profile-links a,aside .email-line,html[lang=zh-CN] aside .degree,html[lang=zh-CN] .profile-links a,html[lang=zh-CN] aside p{font-size:15px}}
 @media(max-width:780px){.section-heading{flex-direction:column;align-items:stretch;row-gap:6px}.section-heading>a{align-self:flex-end}}
 @media(max-width:780px){.section-heading{margin-bottom:46px}.section-heading>a{position:absolute;right:0;top:100%;margin-top:9px}}
+/* Mobile: link back on the title line; slightly smaller section titles so they fit */
+@media(max-width:780px){.section-heading{flex-direction:row;align-items:baseline;justify-content:space-between;flex-wrap:nowrap;margin-bottom:17px;column-gap:12px}.section-heading>a{position:static;margin:0;align-self:auto;white-space:nowrap}}
+@media(max-width:375px){main h2,#about h2,section h2{font-size:20px}}
+@media(max-width:340px){main h2,#about h2,section h2{font-size:18px}.section-heading>a{font-size:13px}}
