@@ -158,3 +158,14 @@ html.sb-round aside .portrait,html.sb-card aside .portrait,aside .portrait{objec
 html.sb-round aside .portrait,html.sb-card aside .portrait,aside .portrait{object-position:31% center}
 aside .borders-pin,aside .flag-next{color:#245c65}
 html[data-theme="dark"] aside .borders-pin,html[data-theme="dark"] aside .flag-next{color:#a8d8d6}
+/* Email and places row share one width; flags span the email text */
+aside .contact-block{display:grid;width:max-content;max-width:100%;grid-column:1/-1}
+aside .contact-block .email-line{margin-left:0;margin-right:0}
+aside .contact-block .borders{margin:12px 0 0}
+aside .contact-block .borders-row{display:grid;grid-template-columns:16px 1fr;column-gap:8px;align-items:center}
+aside .contact-block .borders-pin{width:16px;height:16px;margin:0}
+aside .borders-flags{display:flex;align-items:center;justify-content:space-between}
+aside .contact-block .flag{width:21px;height:14px;border-radius:2px}
+aside .contact-block .borders-arrow{font-size:12px}
+aside .contact-block .flag-next{font-size:15px;width:auto;padding:0}
+@media(min-width:781px){html.sb-round aside .contact-block,html.sb-card aside .contact-block{margin:0 auto}}
