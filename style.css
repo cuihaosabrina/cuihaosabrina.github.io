@@ -151,3 +151,7 @@ aside .email-line + .borders{margin-top:14px}
 aside .borders-title{margin-bottom:5px}
 }
 @media(max-width:780px){.layout{margin-top:12px;padding-top:10px;row-gap:24px}}
+aside .borders-pin{display:inline-flex;width:17px;height:17px;color:#a56c36;margin-right:3px;flex:none}
+aside .borders-pin svg{width:100%;height:100%}
+html[data-theme="dark"] aside .borders-pin{color:#d8b47d}
+html.sb-round aside .portrait,html.sb-card aside .portrait,aside .portrait{object-position:24% center}
