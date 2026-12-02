@@ -223,3 +223,5 @@ html[data-theme="dark"] .section-heading::after{background:#d8b47d}
 @media(max-width:780px){.section-heading{flex-direction:row;align-items:baseline;justify-content:space-between;flex-wrap:wrap;row-gap:4px}.section-heading>a{margin:0;align-self:auto}}
 /* Sidebar one notch smaller than body so both read the same size */
 @media(min-width:781px){aside,aside p,aside .role,aside .degree,.profile-links,.profile-links a,aside .email-line{font-size:14.5px}html[lang=zh-CN] aside,html[lang=zh-CN] aside p,html[lang=zh-CN] aside .role,html[lang=zh-CN] aside .degree,html[lang=zh-CN] .profile-links a,html[lang=zh-CN] aside .email-line{font-size:15px}}
+/* Mobile: sidebar one notch smaller than body, same rule as desktop */
+@media(max-width:780px){aside,aside p,aside .role,aside .degree,.profile-links a,aside .email-line,html[lang=zh-CN] aside .degree,html[lang=zh-CN] .profile-links a,html[lang=zh-CN] aside p{font-size:15px}}
