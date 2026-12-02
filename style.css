@@ -135,3 +135,8 @@ html[data-theme="dark"].sb-card aside{background:#172126;border-color:#2c3c40;bo
 html[data-theme="dark"].sb-round aside .portrait,html[data-theme="dark"].sb-card aside .portrait{box-shadow:0 0 0 4px #111619,0 0 0 5px #35494d}
 }
 @media(min-width:781px){html.sb-card aside{padding:28px 16px 24px}html.sb-card aside .profile-links{column-gap:14px}html.sb-card aside .profile-links a,html.sb-round aside .profile-links a{white-space:nowrap}}
+aside .email-line + .borders{margin-top:18px;padding-top:14px;border-top:1px solid #e1e7e8}
+html[data-theme="dark"] aside .email-line + .borders{border-top-color:#a56c3640}
+@media(min-width:781px){html.sb-round aside{margin-top:22px}}
+@media(max-width:780px){html.sb-round aside .portrait,html.sb-card aside .portrait{width:112px;height:112px;border-radius:50%;border:0;outline:0;box-shadow:0 0 0 3px #fff,0 0 0 4px #dce4e3;object-position:45% 30%;align-self:start;margin-top:4px}
+html[data-theme="dark"].sb-round aside .portrait,html[data-theme="dark"].sb-card aside .portrait{box-shadow:0 0 0 3px #111619,0 0 0 4px #35494d}}
