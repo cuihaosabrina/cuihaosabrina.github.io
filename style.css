@@ -223,3 +223,21 @@ html[data-theme="dark"] .section-heading::after{background:#d8b47d}
 @media(max-width:780px){.section-heading{flex-direction:row;align-items:baseline;justify-content:space-between;flex-wrap:wrap;row-gap:4px}.section-heading>a{margin:0;align-self:auto}}
 /* Sidebar one notch smaller than body so both read the same size */
 @media(min-width:781px){aside,aside p,aside .role,aside .degree,.profile-links,.profile-links a,aside .email-line{font-size:14.5px}html[lang=zh-CN] aside,html[lang=zh-CN] aside p,html[lang=zh-CN] aside .role,html[lang=zh-CN] aside .degree,html[lang=zh-CN] .profile-links a,html[lang=zh-CN] aside .email-line{font-size:15px}}
+/* Simplified research map */
+html.rm-simple #research-map .rm-lede,html.rm-simple #research-map .rm-v,html.rm-simple #research-map .rm-controls{display:none}
+html.rm-simple #research-map .rm-root{border:0;background:none;padding:0;text-align:left}
+html.rm-simple #research-map .rm-root strong{font-size:18px;margin-bottom:2px}
+html.rm-simple #research-map .rm-root span{font-size:14px}
+html.rm-simple #research-map .rm-frame{border:0;background:none;padding:0;margin:10px 0 18px;font-size:13.5px}
+html.rm-simple #research-map .rm-frame .rm-label{display:inline;margin-right:6px}
+html.rm-simple #research-map .rm-frame > div:nth-child(2){display:inline;font-size:13.5px!important}
+html.rm-simple #research-map .rm-toggle{margin:0 0 12px;justify-content:flex-start}
+html.rm-simple #research-map .rm-stage{background:none;border:1px solid var(--rm-line);border-radius:8px}
+html.rm-simple #research-map .rm-stage[aria-expanded="true"]{background:linear-gradient(var(--rm-tint),var(--rm-tint));border:1px solid var(--rm-accent)}
+html.rm-simple #research-map .hf-details{margin-top:4px}
+html.rm-simple #research-map .hf-details > summary{border:0;background:none;padding:0;font-size:13.5px;color:var(--rm-accent);box-shadow:none;cursor:pointer}
+html.rm-simple #research-map .hf-details > summary:hover{text-decoration:underline}
+html.rm-simple #research-map .rm-toggle{border:0;padding:0;background:none;gap:18px}
+html.rm-simple #research-map .rm-tab{padding:2px 0;border-radius:0;font-size:14px;border-bottom:2px solid transparent}
+html.rm-simple #research-map .rm-tab[aria-pressed="true"]{background:none;color:var(--rm-accent);border-bottom-color:var(--rm-accent)}
+html.rm-simple #research-map .rm-tab[aria-pressed="true"]:hover{color:var(--rm-accent)}
