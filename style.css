@@ -231,4 +231,4 @@ html[data-theme="dark"] .section-heading::after{background:#d8b47d}
 @media(max-width:780px){.section-heading{flex-direction:row;align-items:baseline;justify-content:space-between;flex-wrap:nowrap;margin-bottom:17px;column-gap:12px}.section-heading>a{position:static;margin:0;align-self:auto;white-space:nowrap}}
 @media(max-width:375px){main h2,#about h2,section h2{font-size:20px}}
 @media(max-width:340px){main h2,#about h2,section h2{font-size:18px}.section-heading>a{font-size:13px}}
-@media(min-width:781px){header nav a,header nav #site-links a{font-size:16px}}
+@media(min-width:781px){header nav a,header nav #site-links a{font-size:15.5px}html[lang=zh-CN] header nav a,html[lang=zh-CN] header nav #site-links a{font-size:16px}}
