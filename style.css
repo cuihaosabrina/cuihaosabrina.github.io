@@ -179,3 +179,15 @@ html.pub-noyear .publication .venue-year{display:inline}
 html.h-bold main h2,html.h-bold section h2{font-weight:700}
 html.n-bold aside h1{font-weight:700}
 aside h1{font-weight:700}
+/* Type scale matched to Wikipedia: body 16/26, section titles 24, page title ~29, menus 14 */
+body{font-size:16px;line-height:1.625}
+#about > p,main section > p,.publication,.publication p{font-size:16px;line-height:1.625}
+main h2,#about h2,section h2{font-size:24px}
+aside h1{font-size:29px;line-height:1.25}
+html[lang=zh-CN] aside h1{font-size:28px}
+header nav a,header nav #site-links a,.lang-switch button{font-size:14px}
+aside{font-size:14px}
+aside .role{font-size:15px}
+.publication h3{font-size:16px}
+@media(max-width:780px){body,#about > p,main section > p{font-size:16px;line-height:1.625}aside h1{font-size:26px}main h2,#about h2,section h2{font-size:22px}}
+.publication p{font-size:14.5px;line-height:1.55}.publication .venue{font-size:14px}
