@@ -45,6 +45,8 @@
     });
   }
   function label() { if(!toggle)return; toggle.textContent = paused ? 'Play network' : 'Pause network'; toggle.setAttribute('aria-label', paused ? 'Play background animation' : 'Pause background animation'); }
+  const fadeOnScroll=()=>{canvas.style.opacity=String(Math.max(0,1-scrollY/420)*(document.documentElement.dataset.theme==='dark'?.85:.85));};
+  addEventListener('scroll',fadeOnScroll,{passive:true});fadeOnScroll();
   function resize() {
     width = innerWidth; height = innerHeight;
     const ratio = Math.min(devicePixelRatio || 1, 2);

@@ -112,3 +112,5 @@ html[data-theme="dark"] aside .flag{box-shadow:0 0 0 1px rgba(255,255,255,.18)}
 html[data-theme="dark"] aside .flag-next{color:#d8b47d;box-shadow:none}
 html[data-theme="dark"] aside .borders-arrow{color:#7f9396}
 aside .borders-title .wink{font-style:normal;display:inline-block;transform:none}
+/* Quieter background: the network shows only near the top of the page and fades out on scroll */
+#network-background{-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 14%,transparent 48%);mask-image:linear-gradient(to bottom,#000 0,#000 14%,transparent 48%);transition:opacity .2s linear}
