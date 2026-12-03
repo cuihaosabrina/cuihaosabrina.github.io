@@ -243,3 +243,5 @@ main > #media:first-child,main > #talks:first-child{margin-top:0}
 /* Language switch: two equal halves */
 .lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:54px;text-align:center;justify-content:center}
 @media(max-width:780px){.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:48px}}
+.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:44px;padding-left:8px;padding-right:8px}
+@media(max-width:780px){.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:40px;padding-left:6px;padding-right:6px}}
