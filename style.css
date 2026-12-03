@@ -265,3 +265,4 @@ header nav > div#site-links .dream-return{display:none!important}
 :root[data-theme=dark] header nav > div#site-links{background:none}
 }
 @media(max-width:360px){header nav > div#site-links{gap:16px!important}header nav > div#site-links a{font-size:14px}}
+.lang-switch button,:root[data-theme=dark] .lang-switch button{line-height:18px;padding-top:5px;padding-bottom:5px}
