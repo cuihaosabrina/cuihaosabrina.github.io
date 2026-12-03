@@ -247,3 +247,7 @@ main > #media:first-child,main > #talks:first-child{margin-top:0}
 @media(max-width:780px){.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:40px;padding-left:6px;padding-right:6px}}
 .lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:38px;padding-left:5px;padding-right:5px}
 @media(max-width:780px){.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:36px;padding-left:4px;padding-right:4px}}
+/* 中文 optically matched to EN */
+.lang-switch button[data-lang=zh]{font-size:12.5px}
+.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:36px}
+@media(max-width:780px){.lang-switch button[data-lang=zh]{font-size:12px}.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:34px}}
