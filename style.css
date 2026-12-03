@@ -232,3 +232,11 @@ html[data-theme="dark"] .section-heading::after{background:#d8b47d}
 @media(max-width:375px){main h2,#about h2,section h2{font-size:20px}}
 @media(max-width:340px){main h2,#about h2,section h2{font-size:18px}.section-heading>a{font-size:13px}}
 @media(min-width:781px){header nav a,header nav #site-links a{font-size:15.5px}html[lang=zh-CN] header nav a,html[lang=zh-CN] header nav #site-links a{font-size:16px}}
+/* Same active-link style on every page (no extra border height) */
+nav div a[aria-current=page]{border-bottom:0;color:#245c65;font-weight:600;position:relative}
+nav div a[aria-current=page]:after{display:block;content:"";height:2px;background:#245c65;position:absolute;bottom:0;left:0;right:0}
+:root[data-theme="dark"] header nav div a[aria-current=page]{color:#e4c391}
+:root[data-theme="dark"] header nav div a[aria-current=page]:after{background:#e4c391}
+/* First section on every page starts at the same height */
+main > section:first-child{margin-top:0}
+main > #media:first-child,main > #talks:first-child{margin-top:0}
