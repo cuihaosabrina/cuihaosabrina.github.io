@@ -240,3 +240,6 @@ nav div a[aria-current=page]:after{display:block;content:"";height:2px;backgroun
 /* First section on every page starts at the same height */
 main > section:first-child{margin-top:0}
 main > #media:first-child,main > #talks:first-child{margin-top:0}
+/* Language switch: two equal halves */
+.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:54px;text-align:center;justify-content:center}
+@media(max-width:780px){.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:48px}}
