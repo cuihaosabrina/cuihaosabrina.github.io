@@ -301,5 +301,5 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media(max-width:375px){.lang-switch,:root[data-theme=dark] .lang-switch{font-size:14px}header nav > div#site-links{gap:8px!important}}
 @media(max-width:340px){.lang-switch,:root[data-theme=dark] .lang-switch{font-size:12px}header nav > div#site-links{gap:5px!important}}
 /* Optical balance: CJK glyphs fill the em box, Latin caps do not */
-.lang-switch button[data-lang=zh],:root[data-theme=dark] .lang-switch button[data-lang=zh]{font-size:.88em!important}
-.lang-switch button[data-lang=zh]::before{font-size:1.136em}
+.lang-switch button[data-lang=zh],:root[data-theme=dark] .lang-switch button[data-lang=zh]{font-size:.94em!important}
+.lang-switch button[data-lang=zh]::before{font-size:1.064em}
