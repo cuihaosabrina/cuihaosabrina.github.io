@@ -251,3 +251,6 @@ main > #media:first-child,main > #talks:first-child{margin-top:0}
 .lang-switch button[data-lang=zh]{font-size:12.5px}
 .lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:36px}
 @media(max-width:780px){.lang-switch button[data-lang=zh]{font-size:12px}.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:34px}}
+.lang-switch button[data-lang=zh]{font-size:13.25px}
+@media(max-width:780px){.lang-switch button[data-lang=zh]{font-size:12.75px}}
+.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:37px}@media(max-width:780px){.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:34px}}
