@@ -286,3 +286,17 @@ header nav .lang-switch{order:2}
 @media(max-width:375px){header nav > div#site-links{gap:9px!important}header nav > div#site-links a,aside .profile-links a,aside .email-line{font-size:14px}header nav{padding:8px 10px!important}}
 @media(max-width:340px){header nav > div#site-links{gap:5px!important}header nav > div#site-links a{font-size:12px}header nav{gap:6px!important;padding:8px 8px!important}}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+/* Minimal language switch: EN / 中文 as text */
+.lang-switch,:root[data-theme=dark] .lang-switch{border:0!important;background:none!important;padding:0!important;align-items:center;gap:0;margin-left:2px}
+.lang-switch,:root[data-theme=dark] .lang-switch{font-size:15px}
+.lang-switch button,:root[data-theme=dark] .lang-switch button{background:none!important;min-width:0!important;padding:6px 2px!important;color:#8a9a9d!important;font-size:inherit!important;font-weight:400;line-height:1.2!important;border-radius:0}
+.lang-switch button[aria-pressed=true],:root[data-theme=dark] .lang-switch button[aria-pressed=true]{background:none!important;box-shadow:none!important}
+.lang-switch button[aria-pressed=true]{color:#245c65!important;font-weight:600}
+:root[data-theme=dark] .lang-switch button{color:#7f9599!important}
+:root[data-theme=dark] .lang-switch button[aria-pressed=true]{color:#a8d8d6!important;font-weight:600}
+.lang-switch button[data-lang=zh]::before{content:"/";color:#b5c1c3;font-weight:400;margin:0 6px 0 4px}
+:root[data-theme=dark] .lang-switch button[data-lang=zh]::before{color:#4f6468}
+.lang-switch button:hover{color:#245c65!important}:root[data-theme=dark] .lang-switch button:hover{color:#a8d8d6!important}
+@media(min-width:781px){.lang-switch,:root[data-theme=dark] .lang-switch{font-size:15.5px}}
+@media(max-width:375px){.lang-switch,:root[data-theme=dark] .lang-switch{font-size:14px}header nav > div#site-links{gap:8px!important}}
+@media(max-width:340px){.lang-switch,:root[data-theme=dark] .lang-switch{font-size:12px}header nav > div#site-links{gap:5px!important}}
