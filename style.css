@@ -254,3 +254,14 @@ main > #media:first-child,main > #talks:first-child{margin-top:0}
 .lang-switch button[data-lang=zh]{font-size:13.25px}
 @media(max-width:780px){.lang-switch button[data-lang=zh]{font-size:12.75px}}
 .lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:37px}@media(max-width:780px){.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:34px}}
+/* Mobile: show the four sections in a second row instead of a Menu button */
+@media(max-width:780px){
+#menu-toggle{display:none!important}
+header nav{flex-wrap:wrap!important;row-gap:2px!important;padding:8px 16px 0!important}
+header nav > div#site-links{display:flex!important;position:static;order:10;flex-basis:100%;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;gap:22px!important;padding:2px 0 0;background:none;border:0;box-shadow:none;margin-top:2px}
+header nav > div#site-links a{padding:8px 0 10px!important;font-size:15px;position:relative}
+header nav > div#site-links a[aria-current]:after{width:auto;right:0}
+header nav > div#site-links .dream-return{display:none!important}
+:root[data-theme=dark] header nav > div#site-links{background:none}
+}
+@media(max-width:360px){header nav > div#site-links{gap:16px!important}header nav > div#site-links a{font-size:14px}}
